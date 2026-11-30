@@ -1,6 +1,6 @@
 # Typhoon Container Port: Photoreal Chest Cam
 
-![Typhoon Container Port: Photoreal Chest Cam](docs/typhoon-container-terminal.mp4)
+https://github.com/user-attachments/assets/789d6ff9-be6d-4792-a489-d2aeb97db126
 
 Preview clip of the chest-cam walk through Kestrel Reach during Typhoon Ondine.
 
