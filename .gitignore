@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.DS_Store
+
+# Playwright (scripts/capture.mjs), if browsers or reports are written in the repo
+/playwright-report/
+/test-results/
+/blob-report/
+/playwright/.cache/
+/.ms-playwright/
+/ms-playwright/
