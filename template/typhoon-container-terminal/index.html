@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- Typhoon Container Port: Photoreal Chest Cam 1.1.0 | SkillBay Agent Skill | https://skillbay.dev/skills/typhoon-container-terminal | MIT License -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="generator" content="SkillBay typhoon-container-terminal 1.1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Typhoon Night at a Container Terminal: a First-Person three.js Walk</title>
+    <meta name="description" content="Walk a container yard on a typhoon night through a chest-mounted action cam: wind-driven rain in the floodlights, wet tarmac mirroring the masts, a ship-to-shore crane parked with its boom raised. Real-time three.js in the browser." />
+    <meta name="theme-color" content="#0b0907" />
+    <link rel="icon" href="../_shared/icon.svg" />
+    <link rel="stylesheet" href="/vendor/fonts/fonts.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="importmap">{"imports":{"three":"/vendor/three/three.module.js","three/addons/":"/vendor/three/addons/"}}</script>
+  </head>
+  <body>
+    <canvas id="scene" role="img" aria-label="A container yard at night in a typhoon, seen from chest height: stacked shipping containers, floodlight masts in driving rain and wet ground reflecting the lights"></canvas>
+    <div class="ui" id="ui"></div>
+    <div class="loader" id="loader" role="status" aria-live="polite">
+      <p class="loader-mark">Berth 7</p>
+      <p class="loader-step" id="loader-step">Opening the gate</p>
+    </div>
+    <div class="fallback" id="fallback" hidden>
+      <p><strong>Typhoon night</strong> draws the terminal with WebGL, which this browser or device has turned off. Turn on hardware acceleration, or open the page in another browser.</p>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "typhoon-container-terminal",
+  "version": "1.1.0",
+  "private": true,
+  "description": "First-person three.js container terminal in a typhoon, seen through a chest-mounted action cam.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "homepage": "https://skillbay.dev/skills/typhoon-container-terminal",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s045pd/typhoon-container-terminal.git"
+  },
+  "scripts": {
+    "dev": "node scripts/dev-server.mjs",
+    "start": "node scripts/dev-server.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "5.3.0",
+    "@fontsource-variable/inter": "5.3.0",
+    "three": "0.186.1"
+  }
+}
