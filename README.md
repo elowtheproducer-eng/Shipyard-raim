@@ -1,5 +1,9 @@
 # Typhoon Container Port: Photoreal Chest Cam
 
+https://github.com/user-attachments/assets/789d6ff9-be6d-4792-a489-d2aeb97db126
+
+Preview clip of the chest-cam walk through Kestrel Reach during Typhoon Ondine.
+
 A first-person three.js scene of a container terminal in a typhoon, seen through a small waterproof action cam strapped to your chest. The place is Kestrel Reach Container Terminal, Berth 7, at 01:17 as Typhoon Ondine comes ashore. Stacks are lowered and lashed, the ship-to-shore crane is parked with its boom raised, and the rubber-tyred gantries are tied down. Rain is drawn where the floodlights reach it, and the wet ground hands the lamps back as long broken streaks.
 
 The port, the storm, and the shipping lines are invented. Every box, mast, crane, and texture is drawn in code. There are no models, photos, or recordings.
